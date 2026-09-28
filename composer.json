@@ -44,7 +44,7 @@
     ],
     "require": {
         "php": "~8.4.0 || ~8.5.0 || ~8.6.0",
-        "ghostwriter/container": "^7.0.2",
+        "ghostwriter/container": "^7.0.3",
         "psr/event-dispatcher": "^1.0.0"
     },
     "require-dev": {
