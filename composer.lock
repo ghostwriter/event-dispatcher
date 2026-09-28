@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ae3805fea5144a2ffdca6028f96b5951",
+    "content-hash": "dd9e1afca91d37526eab0569bc51de68",
     "packages": [
         {
             "name": "ghostwriter/container",
@@ -263,23 +263,23 @@
         },
         {
             "name": "boundwize/structarmed",
-            "version": "0.17.2",
+            "version": "0.18.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/boundwize/structarmed.git",
-                "reference": "4c9b8d1250ca19261ddf088199296e22d837d618"
+                "reference": "14520dbdd6704d2a922f6f39ea779482325b22c0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/4c9b8d1250ca19261ddf088199296e22d837d618",
-                "reference": "4c9b8d1250ca19261ddf088199296e22d837d618",
+                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/14520dbdd6704d2a922f6f39ea779482325b22c0",
+                "reference": "14520dbdd6704d2a922f6f39ea779482325b22c0",
                 "shasum": ""
             },
             "require": {
                 "boundwize/jsonrecast": "^1.0",
                 "composer-runtime-api": "^2.0",
                 "fidry/cpu-core-counter": "^1.3",
-                "nikic/php-parser": "^5.7",
+                "nikic/php-parser": "^5.9",
                 "php": "^8.2"
             },
             "require-dev": {
@@ -329,7 +329,7 @@
             ],
             "support": {
                 "issues": "https://github.com/boundwize/structarmed/issues",
-                "source": "https://github.com/boundwize/structarmed/tree/0.17.2"
+                "source": "https://github.com/boundwize/structarmed/tree/0.18.1"
             },
             "funding": [
                 {
@@ -337,7 +337,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-09-07T14:34:27+00:00"
+            "time": "2026-09-27T07:10:07+00:00"
         },
         {
             "name": "fidry/cpu-core-counter",
