@@ -407,12 +407,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/ghostwriter/coding-standard.git",
-                "reference": "263e1a52572f452bed867554b2ccd8024877bc54"
+                "reference": "90f6e455b7975c0b135e6b4dda7506237903272a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ghostwriter/coding-standard/zipball/263e1a52572f452bed867554b2ccd8024877bc54",
-                "reference": "263e1a52572f452bed867554b2ccd8024877bc54",
+                "url": "https://api.github.com/repos/ghostwriter/coding-standard/zipball/90f6e455b7975c0b135e6b4dda7506237903272a",
+                "reference": "90f6e455b7975c0b135e6b4dda7506237903272a",
                 "shasum": ""
             },
             "require": {
@@ -467,10 +467,10 @@
                 "pestphp/pest": "*"
             },
             "require-dev": {
-                "boundwize/structarmed": "^0.17.2",
+                "boundwize/structarmed": "^0.17.12",
                 "ghostwriter/phpunit-assertions": "^0.1.1",
                 "mockery/mockery": "^1.6.15",
-                "phpunit/phpunit": "^13.3.3"
+                "phpunit/phpunit": "^13.3.4"
             },
             "default-branch": true,
             "type": "library",
@@ -522,7 +522,7 @@
                     "type": "paypal"
                 }
             ],
-            "time": "2026-09-09T16:31:38+00:00"
+            "time": "2026-09-28T06:28:15+00:00"
         },
         {
             "name": "ghostwriter/phpunit-assertions",
