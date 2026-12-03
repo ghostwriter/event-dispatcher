@@ -4,20 +4,20 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "425cd1c71d668d7130dc71defcc62d7b",
+    "content-hash": "715eebe1bc07a28854dcad86bddf3ca6",
     "packages": [
         {
             "name": "ghostwriter/container",
-            "version": "7.0.3",
+            "version": "7.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ghostwriter/container.git",
-                "reference": "e824db113821a28a4e6e68081f86026cbcabe8f5"
+                "reference": "321259a7cce23e6fc0db72c360a86e20d8a37c70"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ghostwriter/container/zipball/e824db113821a28a4e6e68081f86026cbcabe8f5",
-                "reference": "e824db113821a28a4e6e68081f86026cbcabe8f5",
+                "url": "https://api.github.com/repos/ghostwriter/container/zipball/321259a7cce23e6fc0db72c360a86e20d8a37c70",
+                "reference": "321259a7cce23e6fc0db72c360a86e20d8a37c70",
                 "shasum": ""
             },
             "require": {
@@ -28,12 +28,13 @@
                 "psr/container-implementation": "*"
             },
             "require-dev": {
-                "boundwize/structarmed": "^0.18.1",
+                "boundwize/structarmed": "^0.18.9",
                 "ext-xdebug": "*",
                 "ghostwriter/coding-standard": "dev-main",
                 "ghostwriter/phpunit-assertions": "^0.1.1",
+                "ghostwriter/testify": "^0.1.2",
                 "mockery/mockery": "^1.6.15",
-                "phpunit/phpunit": "^13.3.5"
+                "phpunit/phpunit": "^13.3.6"
             },
             "type": "library",
             "extra": {
@@ -88,7 +89,8 @@
                     "type": "paypal"
                 }
             ],
-            "time": "2026-09-28T06:20:28+00:00"
+            "time": "2026-10-01T19:24:22+00:00",
+            "published-time": "2026-10-01T19:28:56+00:00"
         },
         {
             "name": "psr/container",
@@ -141,7 +143,8 @@
                 "issues": "https://github.com/php-fig/container/issues",
                 "source": "https://github.com/php-fig/container/tree/2.0.2"
             },
-            "time": "2021-11-05T16:47:00+00:00"
+            "time": "2021-11-05T16:47:00+00:00",
+            "published-time": "2021-11-05T16:53:27+00:00"
         },
         {
             "name": "psr/event-dispatcher",
